@@ -1,0 +1,7 @@
+4. 1 = (char **) 0x3ffffe24. The hex value is the address of the memory address argv points to, which is itself
+    a char pointer.
+
+6. {int (int)} 0x40001273 <recur>
+11. info registers
+18. 0x40001261
+21. mov $0x0,%eax
